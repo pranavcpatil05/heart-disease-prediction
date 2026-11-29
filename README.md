@@ -91,11 +91,8 @@ heart-disease-prediction/
 | Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Logistic Regression** | 0.5040 | 0.1810 | **0.4200** | **0.2530** | 0.4689 |
-| **Random Forest** *(default 0.50 cutoff)* | 0.7960 | 0.0000 | 0.0000 | 0.0000 | 0.4952 |
+| **Random Forest** | 0.552 | 0.1771 | 0.340 | 0.0.2329 | 0.4631 |
 | **XGBoost** | 0.6990 | **0.1976** | 0.1650 | 0.1798 | **0.4971** |
-
-*(Note: Lowering Random Forest's probability decision threshold from `0.50` to `~0.22` aligns predictions with the 20% positive base rate and resolves zero minority-class recall.)*
-
 ---
 
 ## Key Takeaways
